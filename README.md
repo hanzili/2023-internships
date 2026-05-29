@@ -73,6 +73,7 @@ We hope you find the information contained below useful and good luck on your co
 | Link | Notes |
 |------|-------|
 | [S23 Canada Internships](https://github.com/jenndryden/Canadian-Tech-Internships-Summer-2023) | Externally sourced list of Canadian internships for Summer 2023 term |
+| [Hanzilla Jobs](https://jobs.hanzilla.co/internships/) | Daily-updated Canadian student internship, co-op, new grad, junior, and entry-level roles across tech, finance, engineering, business, sciences, and more |
 | [S23 Internships](https://github.com/pittcsc/Summer2023-Internships) | Externally sourced list of internships for Summer 2023 term |
 | [Work at a startup](https://www.workatastartup.com/internships) | Various startup internship postings |
 | [cscareers.dev](https://www.cscareers.dev/) | Tech community that releases internships, provides process tracking on applications (Discord link found at the bottom) |
